@@ -5,7 +5,7 @@ checks source content with ripgrep's matching libraries. Ordinary searches walk
 the requested filesystem, respect ignore rules, and scan files outside valid
 index coverage. An index is a filter; cached results are ordering hints.
 
-Current source version: **1.2.0**. The accompanying [SRSL-1.1 licence](LICENSE)
+Current source version: **1.2.0**. The accompanying [SRSL-1.2 licence](LICENSE)
 applies to tgrep; third-party components retain their own licences. See
 [CHANGELOG.md](CHANGELOG.md), [ARCHITECTURE.md](ARCHITECTURE.md), and
 [BENCHMARKS.md](BENCHMARKS.md) for behavior, measurements and limits.
